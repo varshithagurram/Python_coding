@@ -3,6 +3,5 @@ seen=[]
 for i in range (len(arr)):
     if arr[i] not in seen:
         seen.append(arr[i])
-
 arr=seen
 print(len(arr))
