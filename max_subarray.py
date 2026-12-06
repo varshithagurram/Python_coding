@@ -5,7 +5,7 @@ for k in range(len(arr)):
     sum1=sum(arr[k:i])
     sums.append(sum1)
 for k in range (1,len(arr)):
-    for i in range (k,len(arr)-1):
+    for i in range (k,len(arr)):
         sum2=sum(arr[k:i])
         sums.append(sum2)
 print(max(sums))
